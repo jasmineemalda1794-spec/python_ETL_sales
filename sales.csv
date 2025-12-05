@@ -1,0 +1,11 @@
+order_id,product,category,price,quantity,region,order_date
+1,Laptop,Electronics,60000,1,Chennai,2024-01-02
+2,Keyboard,Electronics,1500,2,Trichy,2024-01-05
+3,TV,Electronics,,,Chennai,2024-01-07
+4,Fridge,Home Appliances,25000,1,Chennai,2024-02-01
+5,Bread,Grocery,30,10,Mumbai,2024-02-03
+6,Milk,Grocery,45,,Bangalore,2024-02-06
+7,Laptop,Electronics,58000,1,Mumbai,2024-02-10
+8,Keyboard,Electronics,1600,3,Chennai,2024-02-11
+9,TV,Electronics,42000,1,Mumbai,2024-02-15
+10,Bread,Grocery,,8,Bangalore,2024-02-20
